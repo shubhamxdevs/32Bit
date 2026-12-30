@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ronin",
+    "title": "Crimson Ronin",
+    "category": "Samurai",
+    "color": "Red",
+    "mood": "Dark",
+    "tags": "Japan, Solitude, Katana, Warrior",
+    "position": "Right",
+    "assets": {
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1276315,
+        "ext": "jpg",
+        "key": "ronin-desktop.jpg",
+        "thumb": "/art/ronin-desktop.webp?v=hd2"
+      },
+      "laptop": {
+        "width": 1920,
+        "height": 1200,
+        "bytes": 1364581,
+        "ext": "jpg",
+        "key": "ronin-laptop.jpg",
+        "thumb": "/art/ronin-laptop.webp?v=hd2"
+      },
+      "mobile": {
+        "width": 1080,
+        "height": 2400,
+        "bytes": 1268433,
+        "ext": "jpg",
+        "key": "ronin-mobile.jpg",
+        "thumb": "/art/ronin-mobile.webp?v=hd2"
+      },
+      "dp": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 2768178,
+        "ext": "png",
+        "key": "ronin-dp.png",
+        "thumb": "/art/ronin-dp.webp"
+      }
+    },
+    "hero": "/art/ronin-hero.webp"
+  },
+  {
+    "id": "gear",
+    "title": "Midnight Run",
+    "category": "Cars",
+    "color": "Blue",
+    "mood": "Neon",
+    "tags": "JDM, Tokyo, Drift, City, Dark",
+    "position": "Right",
+    "assets": {
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1453907,
+        "ext": "jpg",
+        "key": "gear-desktop.jpg",
+        "thumb": "/art/gear-desktop.webp?v=hd2"
+      },
+      "laptop": {
+        "width": 1920,
+        "height": 1200,
+        "bytes": 1499019,
+        "ext": "jpg",
+        "key": "gear-laptop.jpg",
+        "thumb": "/art/gear-laptop.webp?v=hd2"
+      },
+      "mobile": {
+        "width": 1080,
+        "height": 2400,
+        "bytes": 1417340,
+        "ext": "jpg",
+        "key": "gear-mobile.jpg",
+        "thumb": "/art/gear-mobile.webp?v=hd2"
+      },
+      "dp": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 2422327,
+        "ext": "png",
+        "key": "gear-dp.png",
+        "thumb": "/art/gear-dp.webp"
+      }
+    },
+    "hero": "/art/gear-hero.webp"
+  },
+  {
+    "id": "road",
+    "title": "The Open Road",
+    "category": "Bikes",
+    "color": "Orange",
+    "mood": "Sunset",
+    "tags": "Freedom, Motorcycle, Coast, Rider",
+    "position": "Right",
+    "assets": {
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1503116,
+        "ext": "jpg",
+        "key": "road-desktop.jpg",
+        "thumb": "/art/road-desktop.webp?v=hd2"
+      },
+      "laptop": {
+        "width": 1920,
+        "height": 1200,
+        "bytes": 1639818,
+        "ext": "jpg",
+        "key": "road-laptop.jpg",
+        "thumb": "/art/road-laptop.webp?v=hd2"
+      },
+      "mobile": {
+        "width": 1080,
+        "height": 2400,
+        "bytes": 1356657,
+        "ext": "jpg",
+        "key": "road-mobile.jpg",
+        "thumb": "/art/road-mobile.webp?v=hd2"
+      },
+      "dp": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 2660297,
+        "ext": "png",
+        "key": "road-dp.png",
+        "thumb": "/art/road-dp.webp"
+      }
+    },
+    "hero": "/art/road-hero.webp"
+  },
+  {
+    "id": "orbit",
+    "title": "Orbital Dawn",
+    "category": "Space",
+    "color": "Purple",
+    "mood": "Dark",
+    "tags": "Astronaut, Earth, Stars, Sci-fi",
+    "position": "Right",
+    "assets": {
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1026277,
+        "ext": "jpg",
+        "key": "orbit-desktop.jpg",
+        "thumb": "/art/orbit-desktop.webp?v=hd2"
+      },
+      "laptop": {
+        "width": 1920,
+        "height": 1200,
+        "bytes": 1117169,
+        "ext": "jpg",
+        "key": "orbit-laptop.jpg",
+        "thumb": "/art/orbit-laptop.webp?v=hd2"
+      },
+      "mobile": {
+        "width": 1080,
+        "height": 2400,
+        "bytes": 1108204,
+        "ext": "jpg",
+        "key": "orbit-mobile.jpg",
+        "thumb": "/art/orbit-mobile.webp?v=hd2"
+      },
+      "dp": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 2578928,
+        "ext": "png",
+        "key": "orbit-dp.png",
+        "thumb": "/art/orbit-dp.webp"
+      }
+    },
+    "hero": "/art/orbit-hero.webp"
+  },
+  {
+    "id": "still",
+    "title": "Still Point",
+    "category": "Nature",
+    "color": "Green",
+    "mood": "Calm",
+    "tags": "Monk, Meditation, Rain, Bamboo, Dark",
+    "position": "Left",
+    "assets": {
+      "desktop": {
+        "width": 1920,
+        "height": 1080,
+        "bytes": 1411171,
+        "ext": "jpg",
+        "key": "still-desktop.jpg",
+        "thumb": "/art/still-desktop.webp?v=hd2"
+      },
+      "laptop": {
+        "width": 1920,
+        "height": 1200,
+        "bytes": 1520161,
+        "ext": "jpg",
+        "key": "still-laptop.jpg",
+        "thumb": "/art/still-laptop.webp?v=hd2"
+      },
+      "mobile": {
+        "width": 1080,
+        "height": 2400,
+        "bytes": 1474940,
+        "ext": "jpg",
+        "key": "still-mobile.jpg",
+        "thumb": "/art/still-mobile.webp?v=hd2"
+      },
+      "dp": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 3210168,
+        "ext": "png",
+        "key": "still-dp.png",
+        "thumb": "/art/still-dp.webp"
+      }
+    },
+    "hero": "/art/still-hero.webp"
+  }
+]
