@@ -1,5 +1,6 @@
 import { Logo } from './Brand'
 import { formats } from '../shared.js'
+import { originalUrl } from './originals.js'
 import { phoneCrop, phoneFits } from '../shared.js'
 import React, { useEffect, useState, useRef } from 'react'
 import {
@@ -330,7 +331,7 @@ export function Viewer({ set, initial, close, saved, like, organize, download, p
   const crop = view === 'mobile' ? phoneCrop(a, fit) : null
   const output = crop || a
   const [loaded, show] = useState('')
-  const src = '/api/original/' + encodeURIComponent(set.id) + '/' + view + '?v=' + a.bytes
+  const src = originalUrl(set, view)
   const shape =
     Math.max(screen.width, screen.height) / Math.max(1, Math.min(screen.width, screen.height))
   const suggested = Object.keys(phoneFits).find(

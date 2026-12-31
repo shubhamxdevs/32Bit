@@ -1,3 +1,4 @@
+import { useGallery } from './useGallery.js'
 import { Logo } from './Brand'
 import { phoneCrop } from '../shared.js'
 import React, { useState, useEffect, useRef } from 'react'
@@ -34,7 +35,6 @@ import {
   devices,
   names,
   unique,
-  busyIcon,
 } from './ui'
 import Admin from './Admin'
 import './style.css'
@@ -50,9 +50,7 @@ const labels = {
 }
 const clean = (s) => s.toLowerCase().trim()
 function App() {
-  const [items, setItems] = useState(null),
-    [loadError, loadErr] = useState('')
-  const [profile, me] = useState({ user: null, likes: [], history: [] })
+  const { items, setItems, profile, refresh, reload, resetSession, live } = useGallery(api)
   const { user, likes, history } = profile
   const [page, go] = useState('explore'),
     [menu, showMenu] = useState(false)
@@ -77,15 +75,7 @@ function App() {
     tell(t)
     timer.current = setTimeout(() => tell(''), 3500)
   }
-  const refresh = async () => me(await api('me'))
-  async function reload() {
-    const [data, session] = await Promise.all([api('catalog'), api('me')])
-    setItems(data)
-    me(session)
-    loadErr('')
-  }
   useEffect(() => {
-    reload().catch((e) => loadErr(e.message))
     const keys = (e) => {
       if (e.key === 'Escape') showMenu(false)
       if (
@@ -127,8 +117,8 @@ function App() {
     window.scrollTo(0, 0)
   }
   async function afterAuth() {
-    const record = await api('me')
-    me(record)
+    const record = await refresh()
+    if (!record) return
     if (auth.like) await save(auth.like)
     if (auth.organize) organize(auth.organize)
     if (auth.next) navigate(auth.next, record.user)
@@ -137,7 +127,7 @@ function App() {
   async function logout() {
     try {
       await api('auth/logout', 'POST')
-      me({ user: null, likes: [], history: [] })
+      resetSession()
       navigate('explore')
     } catch (e) {
       notify(e.message)
@@ -201,7 +191,8 @@ function App() {
   const isExplore = page === 'explore',
     isHistory = page === 'history'
   const resolve = (id) => items?.find((s) => s.id === id)
-  const featured = [...(items || [])]
+  const local = live ? [] : items.filter(s => s.sample)
+  const featured = [...(local.length ? local : items)]
     .sort((a, b) => Number(b.featured) - Number(a.featured))
     .slice(0, 5)
   const hero = featured[index] || featured[0]
@@ -333,17 +324,7 @@ function App() {
         </div>
       </header>
       <main className="wrap">
-        {loadError ? (
-          <div className="empty">
-            <h2>Gallery unavailable</h2>
-            <p>{loadError}</p>
-            <button className="primary" onClick={() => reload().catch((e) => loadErr(e.message))}>
-              Retry
-            </button>
-          </div>
-        ) : !items ? (
-          <div className="loading">{busyIcon}</div>
-        ) : page === 'admin' && user?.admin ? (
+        {page === 'admin' && user?.admin ? (
           <Admin {...{ items, reload, notify, view }} />
         ) : (
           <>
